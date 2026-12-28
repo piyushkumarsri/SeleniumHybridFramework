@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-28T21:37:14 IST" name="Suite" finished-at="2026-12-28T21:37:25 IST" duration-ms="11226">
+    <groups>
+    </groups>
+    <test started-at="2026-12-28T21:37:14 IST" name="Test" finished-at="2026-12-28T21:37:25 IST" duration-ms="11226">
+      <class name="testCases.RegistraionTest">
+        <test-method is-config="true" signature="setUp(java.lang.String,java.lang.String)[pri:0, instance:testCases.RegistraionTest@128d2484]" started-at="2026-12-28T21:37:15 IST" name="setUp" finished-at="2026-12-28T21:37:21 IST" duration-ms="6672" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[window]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testRegistraionOnShopApp()[pri:0, instance:testCases.RegistraionTest@128d2484]" started-at="2026-12-28T21:37:21 IST" name="testRegistraionOnShopApp" finished-at="2026-12-28T21:37:24 IST" duration-ms="3191" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRegistraionOnShopApp -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.RegistraionTest@128d2484]" started-at="2026-12-28T21:37:24 IST" name="tearDown" finished-at="2026-12-28T21:37:25 IST" duration-ms="414" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.RegistraionTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
